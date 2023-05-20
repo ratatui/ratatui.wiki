@@ -1,5 +1,3 @@
-# Apps using `ratatui`
-
 Here you will find a list of TUI applications that are made using `ratatui`.
 
 ## 📝 Table of Contents
@@ -12,7 +10,7 @@ Here you will find a list of TUI applications that are made using `ratatui`.
 - [👨‍💻 System Administration](#-system-administration)
 - [🌌 Other](#-other)
 
-#### 💻 Development Tools
+## 💻 Development Tools
 
 - [desed](https://github.com/SoptikHa2/desed): Debugging tool for sed scripts
 - [gitui](https://github.com/extrawurst/gitui): Terminal UI for Git
@@ -21,7 +19,7 @@ Here you will find a list of TUI applications that are made using `ratatui`.
 - [repgrep](https://github.com/acheronfail/repgrep): An interactive replacer for ripgrep that makes it easy to find and replace across files on the command line
 - [tenere](https://github.com/pythops/tenere): TUI interface for LLMs written in Rust
 
-#### 🕹️ Games and Entertainment
+## 🕹️ Games and Entertainment
 
 - [Battleship.rs](https://github.com/deepu105/battleship-rs): Terminal-based Battleship game
 - [game-of-life-rs](https://github.com/kachark/game-of-life-rs): Conway's Game of Life implemented in Rust and visualized with tui-rs
@@ -29,7 +27,7 @@ Here you will find a list of TUI applications that are made using `ratatui`.
 - [minesweep](https://github.com/cpcloud/minesweep-rs): Terminal-based Minesweeper game
 - [rust-sadari-cli](https://github.com/24seconds/rust-sadari-cli): rust sadari game based on terminal! (Ghost leg or Amidakuji in another words)
 
-#### 🚀 Productivity and Utilities
+## 🚀 Productivity and Utilities
 
 - [diskonaut](https://github.com/imsnif/diskonaut): Terminal-based disk space navigator
 - [exhaust](https://github.com/heyrict/exhaust): Exhaust all your possibilities.. for the next coming exam
@@ -39,14 +37,14 @@ Here you will find a list of TUI applications that are made using `ratatui`.
 - [taskwarrior-tui](https://github.com/kdheepak/taskwarrior-tui): TUI for the Taskwarrior command-line task manager
 - [tickrs](https://github.com/tarkah/tickrs): Stock market ticker in the terminal
 
-#### 🎼 Music and Media
+## 🎼 Music and Media
 
 - [glicol-cli](https://github.com/glicol/glicol-cli): Cross-platform music live coding in terminal
 - [spotify-tui](https://github.com/Rigellute/spotify-tui): Spotify client for the terminal
 - [twitch-tui](https://github.com/Xithrius/twitch-tui): Twitch chat in the terminal
 - [ytui-music](https://github.com/sudipghimire533/ytui-music): Listen to music from YouTube in the terminal
 
-#### 🌐 Networking and Internet
+## 🌐 Networking and Internet
 
 - [adsb_deku/radar](https://github.com/wcampbell0x2a/adsb_deku#radar-tui): TUI for displaying ADS-B data from aircraft
 - [bandwhich](https://github.com/imsnif/bandwhich): Displays network utilization by process
@@ -60,7 +58,7 @@ Here you will find a list of TUI applications that are made using `ratatui`.
 - [tsuchita](https://github.com/kamiyaa/tsuchita): client-server notification center for dbus desktop notifications
 - [vector](https://github.com/vectordotdev/vector): A high-performance observability data pipeline
 
-#### 👨‍💻 System Administration
+## 👨‍💻 System Administration
 
 - [bottom](https://github.com/ClementTsang/bottom): Cross-platform graphical process/system monitor
 - [kdash](https://github.com/kdash-rs/kdash): A simple and fast dashboard for Kubernetes
@@ -73,7 +71,7 @@ Here you will find a list of TUI applications that are made using `ratatui`.
 - [ytop](https://github.com/cjbassi/ytop): TUI system monitor for Linux
 - [zenith](https://github.com/bvaisvil/zenith): Cross-platform monitoring tool for system stats
 
-#### 🌌 Other
+## 🌌 Other
 
 - [cotp](https://github.com/replydev/cotp): Command-line TOTP/HOTP authenticator app
 - [cube timer](https://github.com/paarthmadan/cube): A tui for cube timing, written in Rust
