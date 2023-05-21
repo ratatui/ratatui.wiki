@@ -50,7 +50,7 @@ Added items to the public API
 +pub fn ratatui::widgets::TableState::offset(&self) -> usize
 ```
 
-## Public API changes not yet released (target 0.21.0)
+## Public API changes not yet released (commit fa02cf0f, target 0.21.0)
 
 ```diff
 ❯ cargo public-api diff v0.20.1..HEAD
