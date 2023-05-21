@@ -10,7 +10,7 @@ Here you will find a list of TUI applications that are made using `ratatui`.
 - [👨‍💻 System Administration](#-system-administration)
 - [🌌 Other](#-other)
 
-## 💻 Development Tools
+# 💻 Development Tools
 
 - [desed](https://github.com/SoptikHa2/desed): Debugging tool for sed scripts
 - [gitui](https://github.com/extrawurst/gitui): Terminal UI for Git
