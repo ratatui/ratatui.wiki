@@ -1,6 +1,4 @@
-Here you will find a list of TUI applications that are made using `ratatui`.
-
-# 📝 Table of Contents
+Here you will find a list of TUI applications that are made using `ratatui` and `tui`.
 
 - [💻 Development Tools](#-development-tools)
 - [🕹️ Games and Entertainment](#-games-and-entertainment)
