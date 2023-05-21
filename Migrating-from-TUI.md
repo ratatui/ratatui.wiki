@@ -18,23 +18,9 @@ The changes between versions are documented in the project's [CHANGELOG](https:/
 
 ## Public API differences (from tui 0.19 to ratatui 0.20.1):
 
-```
+```diff
 ❯ cargo public-api diff ratatui-0.19.0-api..v0.20.1
-    Blocking waiting for file lock on package cache
-    Updating crates.io index
-    Blocking waiting for file lock on package cache
-    Blocking waiting for file lock on package cache
-    Blocking waiting for file lock on package cache
-    Blocking waiting for file lock on build directory
- Documenting ratatui v0.19.0 (/Users/joshka/local/ratatui)
-    Finished dev [unoptimized + debuginfo] target(s) in 10.06s
-    Blocking waiting for file lock on package cache
-    Updating crates.io index
-    Blocking waiting for file lock on package cache
-    Blocking waiting for file lock on package cache
-    Blocking waiting for file lock on build directory
- Documenting ratatui v0.20.1 (/Users/joshka/local/ratatui)
-    Finished dev [unoptimized + debuginfo] target(s) in 12.28s
+
 Removed items from the public API
 =================================
 (none)
@@ -66,18 +52,9 @@ Added items to the public API
 
 ## Public API changes not yet released (target 0.21.0)
 
-```
+```diff
 ❯ cargo public-api diff v0.20.1..HEAD
-    Blocking waiting for file lock on build directory
- Documenting ratatui v0.20.1 (/Users/joshka/local/ratatui)
-    Finished dev [unoptimized + debuginfo] target(s) in 10.23s
-    Updating crates.io index
-    Blocking waiting for file lock on package cache
-    Blocking waiting for file lock on package cache
-    Blocking waiting for file lock on package cache
-    Blocking waiting for file lock on build directory
- Documenting ratatui v0.20.1 (/Users/joshka/local/ratatui)
-    Finished dev [unoptimized + debuginfo] target(s) in 13.61s
+
 Removed items from the public API
 =================================
 -pub fn ratatui::style::Style::bg(self, color: ratatui::style::Color) -> ratatui::style::Style
