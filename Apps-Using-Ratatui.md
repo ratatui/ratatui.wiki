@@ -8,6 +8,10 @@ Here you will find a list of TUI applications that are made using `ratatui` and 
 - [👨‍💻 System Administration](#-system-administration)
 - [🌌 Other](#-other)
 
+Aside from those listed here, many other apps and libraries can be easily be found via the reverse dependencies on crates.io:
+- https://crates.io/crates/ratatui/reverse_dependencies
+- https://crates.io/crates/tui/reverse_dependencies
+
 # 💻 Development Tools
 
 - [desed](https://github.com/SoptikHa2/desed): Debugging tool for sed scripts
