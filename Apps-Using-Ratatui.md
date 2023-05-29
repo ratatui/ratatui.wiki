@@ -51,6 +51,7 @@ Aside from those listed here, many other apps and libraries can be easily be fou
 # 🌐 Networking and Internet
 
 - [adsb_deku/radar](https://github.com/wcampbell0x2a/adsb_deku#radar-tui): TUI for displaying ADS-B data from aircraft
+- [AdGuardian-Term](https://github.com/Lissy93/AdGuardian-Term): Real-time traffic monitoring and statistics for AdGuard Home
 - [bandwhich](https://github.com/imsnif/bandwhich): Displays network utilization by process
 - [conclusive](https://github.com/mrusme/conclusive): A command line client for Plausible Analytics
 - [gping](https://github.com/orf/gping/): Ping tool with a graph
