@@ -475,3 +475,5 @@ Added items to the public API
 +pub ratatui::Viewport::Inline(u16)
 ```
 </details>
+
+## TODO - Add backwards compatibility notes here
