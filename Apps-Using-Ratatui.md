@@ -69,6 +69,7 @@ Aside from those listed here, many other apps and libraries can be easily be fou
 - [kdash](https://github.com/kdash-rs/kdash): A simple and fast dashboard for Kubernetes
 - [kmon](https://github.com/orhun/kmon): Linux Kernel Manager and Activity Monitor
 - [kubectl-watch](https://github.com/imuxin/kubectl-watch): A kubectl plugin to provide a pretty delta change view of being watched kubernetes resources
+- [kubetui](https://github.com/sarub0b0/kubetui): TUI for real-time monitoring of Kubernetes resources
 - [logss](https://github.com/todoesverso/logss): A simple cli for logs splitting
 - [oxker](https://github.com/mrjackwills/oxker): Simple TUI to view & control docker containers
 - [systeroid](https://github.com/orhun/systeroid): A more powerful alternative to sysctl(8) with a terminal user interface
