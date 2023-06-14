@@ -40,6 +40,7 @@ Aside from those listed here, many other apps and libraries can be easily be fou
 - [taskwarrior-tui](https://github.com/kdheepak/taskwarrior-tui): TUI for the Taskwarrior command-line task manager
 - [tickrs](https://github.com/tarkah/tickrs): Stock market ticker in the terminal
 - [tts-tui](https://github.com/lesleyrs/tts-tui): Text to speech app that reads from clipboard
+- [Jirust](https://github.com/moali87/jirust): A Jira TUI
 
 # 🎼 Music and Media
 
