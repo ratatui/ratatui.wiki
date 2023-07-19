@@ -40,7 +40,7 @@ The changes between versions are documented in the project's [CHANGELOG](https:/
 
 <details>
 <summary>
-Public API differences (from ratatui 0.21.0 to ratatui 0.22.0):
+Public API differences between ratatui 0.21.0 and ratatui 0.22.0:
 </summary>
 
 ```diff
@@ -4576,9 +4576,11 @@ Added items to the public API
 +pub fn ratatui::widgets::Tabs<'a>::reset(self) -> T
 ```
 
+</details>
+
 <details>
 <summary>
-Public API differences between ratatui 0.20.1 and 0.21.0
+Public API differences between ratatui 0.20.1 and ratatui 0.21.0
 </summary>
 
 ```diff
