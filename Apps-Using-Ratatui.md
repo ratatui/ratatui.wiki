@@ -73,6 +73,7 @@ Aside from those listed here, many other apps and libraries can be easily be fou
 - [kubetui](https://github.com/sarub0b0/kubetui): TUI for real-time monitoring of Kubernetes resources
 - [logss](https://github.com/todoesverso/logss): A simple cli for logs splitting
 - [oxker](https://github.com/mrjackwills/oxker): Simple TUI to view & control docker containers
+- [pumas](https://github.com/graelo/pumas): Power Usage Monitor for Apple Silicon
 - [systeroid](https://github.com/orhun/systeroid): A more powerful alternative to sysctl(8) with a terminal user interface
 - [xplr](https://github.com/sayanarijit/xplr): Hackable, minimal, and fast TUI file explorer
 - [ytop](https://github.com/cjbassi/ytop): TUI system monitor for Linux
