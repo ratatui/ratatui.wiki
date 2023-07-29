@@ -8,9 +8,11 @@ Here you will find a list of TUI applications that are made using `ratatui` and 
 - [👨‍💻 System Administration](#-system-administration)
 - [🌌 Other](#-other)
 
-Aside from those listed here, many other apps and libraries can be easily be found via the reverse dependencies on crates.io:
+Aside from those listed here, many other apps and libraries can be easily be found via the reverse dependencies on crates.io and GitHub:
 - https://crates.io/crates/ratatui/reverse_dependencies
 - https://crates.io/crates/tui/reverse_dependencies
+- https://github.com/ratatui-org/ratatui/network/dependents
+- https://github.com/fdehau/tui-rs/network/dependents?package_id=UGFja2FnZS0zMjE3MzkzMDMx
 
 # 💻 Development Tools
 
