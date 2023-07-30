@@ -22,6 +22,7 @@ Aside from those listed here, many other apps and libraries can be easily be fou
 - [joshuto](https://github.com/kamiyaa/joshuto): Ranger-like terminal file manager written in Rust
 - [repgrep](https://github.com/acheronfail/repgrep): An interactive replacer for ripgrep that makes it easy to find and replace across files on the command line
 - [tenere](https://github.com/pythops/tenere): TUI interface for LLMs written in Rust
+- [nomad](https://github.com/JosephLai241/nomad): Customizable next-gen tree command with Git integration and TUI
 
 # 🕹️ Games and Entertainment
 
