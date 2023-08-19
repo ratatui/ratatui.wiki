@@ -38,6 +38,7 @@ Aside from those listed here, many other apps and libraries can be easily be fou
 - [diskonaut](https://github.com/imsnif/diskonaut): Terminal-based disk space navigator
 - [exhaust](https://github.com/heyrict/exhaust): Exhaust all your possibilities.. for the next coming exam
 - [gpg-tui](https://github.com/orhun/gpg-tui): Manage your GnuPG keys with ease!
+- [lazy-etherscan](https://github.com/woxjro/lazy-etherscan): A Simple Terminal UI for the Ethereum Blockchain Explorer
 - [meteo-tui](https://github.com/16arpi/meteo-tui): French weather app in the command line
 - [rusty-krab-manager](https://github.com/aryakaul/rusty-krab-manager): time management tui in rust
 - [taskwarrior-tui](https://github.com/kdheepak/taskwarrior-tui): TUI for the Taskwarrior command-line task manager
