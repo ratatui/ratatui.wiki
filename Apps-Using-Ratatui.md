@@ -68,6 +68,7 @@ Aside from those listed here, many other apps and libraries can be easily be fou
 - [trippy](https://github.com/fujiapple852/trippy): Network diagnostic tool
 - [tsuchita](https://github.com/kamiyaa/tsuchita): client-server notification center for dbus desktop notifications
 - [vector](https://github.com/vectordotdev/vector): A high-performance observability data pipeline
+- [vincenzo](https://github.com/gabrieldemian/vincenzo): A bittorrent client for the terminal with vim-like keybindings
 
 # 👨‍💻 System Administration
 
