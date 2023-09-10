@@ -46,6 +46,7 @@ Aside from those listed here, many other apps and libraries can be easily be fou
 - [tts-tui](https://github.com/lesleyrs/tts-tui): Text to speech app that reads from clipboard
 - [Jirust](https://github.com/moali87/jirust): A Jira TUI
 - [igrep](https://github.com/konradsz/igrep): Interactive Grep
+- [todolist-rust](https://github.com/ebubekirgungor/todolist-rust): A terminal-based simple to-do app
 
 # 🎼 Music and Media
 
@@ -93,4 +94,3 @@ Aside from those listed here, many other apps and libraries can be easily be fou
 - [hwatch](https://github.com/blacknon/hwatch): Alternative watch command with command history and diffs
 - [poketex](https://github.com/ckaznable/poketex): Simple Pokedex based on TUI
 - [termchat](https://github.com/lemunozm/termchat): Terminal chat through the LAN with video streaming and file transfer
-- [todolist-rust](https://github.com/ebubekirgungor/todolist-rust): A terminal-based simple to-do app
