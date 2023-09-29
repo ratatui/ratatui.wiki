@@ -5,6 +5,8 @@ Several options are available to migrate apps and libs:
 - Replace ratatui fully
 - Support both tui and ratatui (useful for libraries)
 
+See the [BREAKING-CHANGES](https://github.com/ratatui-org/ratatui/blob/main/BREAKING-CHANGES.md) doc for more information on upgrading between versions.
+
 ## Drop in replacement
 
 The simplest approach to migrating to ratatui is to use it as drop in replacement for tui and updating the terminal libraries used (crossterm / termion). E.g.:
