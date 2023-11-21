@@ -48,6 +48,7 @@ Aside from those listed here, many other apps and libraries can be easily be fou
 - [Jirust](https://github.com/moali87/jirust): A Jira TUI
 - [igrep](https://github.com/konradsz/igrep): Interactive Grep
 - [todolist-rust](https://github.com/ebubekirgungor/todolist-rust): A terminal-based simple to-do app
+- [thesaurust](https://github.com/QuietPigeon2001/thesaurust): A terminal-based dictionary app
 
 # 🎼 Music and Media
 
