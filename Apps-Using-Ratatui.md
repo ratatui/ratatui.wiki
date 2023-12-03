@@ -28,6 +28,7 @@ Aside from those listed here, many other apps and libraries can be easily be fou
 # 🕹️ Games and Entertainment
 
 - [Battleship.rs](https://github.com/deepu105/battleship-rs): Terminal-based Battleship game
+- [Chess-tui](https://github.com/thomas-mauran/chess-tui): Terminal-based Chess game
 - [game-of-life-rs](https://github.com/kachark/game-of-life-rs): Conway's Game of Life implemented in Rust and visualized with tui-rs
 - [oxycards](https://github.com/BrookJeynes/oxycards): Quiz card application built within the terminal
 - [minesweep](https://github.com/cpcloud/minesweep-rs): Terminal-based Minesweeper game
